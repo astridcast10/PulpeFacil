@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Pastel Purple Palette -->
+    <color name="pastel_purple_light">#F3E5F5</color>
+    <color name="pastel_purple_medium">#E1BEE7</color>
+    <color name="pastel_purple_dark">#CE93D8</color>
+    <color name="pastel_purple_accent">#BA68C8</color>
+    <color name="pastel_purple_primary">#AB47BC</color>
+    <color name="pastel_purple_text">#6A1B9A</color>
+</resources>
