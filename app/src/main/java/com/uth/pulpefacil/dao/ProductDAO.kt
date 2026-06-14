@@ -1,9 +1,9 @@
-package com.uth.pulpepos.dao
+package com.uth.pulpefacil.dao
 
 import android.content.ContentValues
 import android.content.Context
-import com.uth.pulpepos.db.DatabaseHelper
-import com.uth.pulpepos.model.Product
+import com.uth.pulpefacil.db.DatabaseHelper
+import com.uth.pulpefacil.model.Product
 
 class ProductDAO(context: Context) {
     private val dbHelper = DatabaseHelper(context)

@@ -1,11 +1,11 @@
-package com.uth.pulpepos.activities
+package com.uth.pulpefacil.activities
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.RecyclerView
-import com.uth.pulpepos.R
-import com.uth.pulpepos.adapter.MovementAdapter
-import com.uth.pulpepos.dao.MovementDAO
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.adapter.MovementAdapter
+import com.uth.pulpefacil.dao.MovementDAO
 
 class MovementHistoryActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

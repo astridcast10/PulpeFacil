@@ -1,4 +1,4 @@
-package com.uth.pulpepos.activities
+package com.uth.pulpefacil.activities
 
 import android.app.Activity
 import android.content.Intent
@@ -16,9 +16,9 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.FileProvider
-import com.uth.pulpepos.R
-import com.uth.pulpepos.dao.ProductDAO
-import com.uth.pulpepos.model.Product
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.dao.ProductDAO
+import com.uth.pulpefacil.model.Product
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.InputStream

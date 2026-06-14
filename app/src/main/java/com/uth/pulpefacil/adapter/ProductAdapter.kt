@@ -1,4 +1,4 @@
-package com.uth.pulpepos.adapter
+package com.uth.pulpefacil.adapter
 
 import android.graphics.BitmapFactory
 import android.util.Base64
@@ -8,8 +8,8 @@ import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.uth.pulpepos.R
-import com.uth.pulpepos.model.Product
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.model.Product
 
 class ProductAdapter(
     private var productList: List<Product>,

@@ -1,4 +1,4 @@
-package com.uth.pulpepos
+package com.uth.pulpefacil
 
 import org.junit.Test
 

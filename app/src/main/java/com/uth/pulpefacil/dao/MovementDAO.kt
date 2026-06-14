@@ -1,9 +1,9 @@
-package com.uth.pulpepos.dao
+package com.uth.pulpefacil.dao
 
 import android.content.ContentValues
 import android.content.Context
-import com.uth.pulpepos.db.DatabaseHelper
-import com.uth.pulpepos.model.Movement
+import com.uth.pulpefacil.db.DatabaseHelper
+import com.uth.pulpefacil.model.Movement
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

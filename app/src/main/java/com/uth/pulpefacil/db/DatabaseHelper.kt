@@ -1,4 +1,4 @@
-package com.uth.pulpepos.db
+package com.uth.pulpefacil.db
 
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
@@ -7,7 +7,7 @@ import android.database.sqlite.SQLiteOpenHelper
 class DatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
 
     companion object {
-        private const val DATABASE_NAME = "pulpepos.db"
+        private const val DATABASE_NAME = "pulpefacil.db"
         private const val DATABASE_VERSION = 3
 
         // Table Products

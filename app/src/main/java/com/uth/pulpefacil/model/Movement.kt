@@ -1,4 +1,4 @@
-package com.uth.pulpepos.model
+package com.uth.pulpefacil.model
 
 data class Movement(
     val id: Int? = null,

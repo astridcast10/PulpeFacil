@@ -1,4 +1,4 @@
-package com.uth.pulpepos.adapter
+package com.uth.pulpefacil.adapter
 
 import android.view.LayoutInflater
 import android.view.View
@@ -6,8 +6,8 @@ import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.uth.pulpepos.R
-import com.uth.pulpepos.model.Movement
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.model.Movement
 
 class MovementAdapter(private val movementList: List<Movement>) :
     RecyclerView.Adapter<MovementAdapter.MovementViewHolder>() {

@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PulpePos"
+rootProject.name = "PulpeFacil"
 include(":app")

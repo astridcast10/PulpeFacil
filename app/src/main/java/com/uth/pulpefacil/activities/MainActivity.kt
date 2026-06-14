@@ -1,4 +1,4 @@
-package com.uth.pulpepos.activities
+package com.uth.pulpefacil.activities
 
 import android.content.Intent
 import android.os.Bundle
@@ -12,10 +12,10 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.recyclerview.widget.RecyclerView
-import com.uth.pulpepos.R
-import com.uth.pulpepos.adapter.ProductAdapter
-import com.uth.pulpepos.dao.ProductDAO
-import com.uth.pulpepos.model.Product
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.adapter.ProductAdapter
+import com.uth.pulpefacil.dao.ProductDAO
+import com.uth.pulpefacil.model.Product
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 
 class MainActivity : AppCompatActivity() {

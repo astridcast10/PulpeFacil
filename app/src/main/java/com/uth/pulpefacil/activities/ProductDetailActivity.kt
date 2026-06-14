@@ -1,4 +1,4 @@
-package com.uth.pulpepos.activities
+package com.uth.pulpefacil.activities
 
 import android.app.Activity
 import android.content.Intent
@@ -17,9 +17,9 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.FileProvider
-import com.uth.pulpepos.R
-import com.uth.pulpepos.dao.ProductDAO
-import com.uth.pulpepos.model.Product
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.dao.ProductDAO
+import com.uth.pulpefacil.model.Product
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.InputStream
@@ -48,7 +48,7 @@ class ProductDetailActivity : AppCompatActivity() {
     private var encodedImage: String? = null
     private var currentPhotoPath: String? = null
     private val productDAO by lazy { ProductDAO(this) }
-    private val movementDAO by lazy { com.uth.pulpepos.dao.MovementDAO(this) }
+    private val movementDAO by lazy { com.uth.pulpefacil.dao.MovementDAO(this) }
 
     private val cameraLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         if (result.resultCode == Activity.RESULT_OK) {
@@ -156,7 +156,7 @@ class ProductDetailActivity : AppCompatActivity() {
 
     private fun registerMovement(type: String, qty: Int) {
         currentProduct?.id?.let { id ->
-            val movement = com.uth.pulpepos.model.Movement(
+            val movement = com.uth.pulpefacil.model.Movement(
                 productId = id,
                 qty = qty,
                 type = type,

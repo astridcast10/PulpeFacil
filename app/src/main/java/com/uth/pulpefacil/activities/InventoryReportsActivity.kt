@@ -1,12 +1,12 @@
-package com.uth.pulpepos.activities
+package com.uth.pulpefacil.activities
 
 import android.os.Bundle
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.RecyclerView
-import com.uth.pulpepos.R
-import com.uth.pulpepos.adapter.ProductAdapter
-import com.uth.pulpepos.dao.ProductDAO
+import com.uth.pulpefacil.R
+import com.uth.pulpefacil.adapter.ProductAdapter
+import com.uth.pulpefacil.dao.ProductDAO
 
 class InventoryReportsActivity : AppCompatActivity() {
 

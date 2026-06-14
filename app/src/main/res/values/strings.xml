@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">PulpePos</string>
+    <string name="app_name">PulpeFacil</string>
     <string name="critical_stock_title">Inventario Crítico</string>
     <string name="critical_stock_message">Los siguientes productos tienen poco stock:</string>
     <string name="search_hint">Buscar producto...</string>
